@@ -1,7 +1,8 @@
-import parent.Character;
+import lotr.Hobbit;
+import lotr.Character;
 
 public class GameManager {
-    public void fight(Character c1, parent.Character c2) {
+    public void fight(Character c1, Character c2) {
         if (c1 instanceof Hobbit && c2 instanceof Hobbit) {
             System.out.println("Hobbits cannot fight");
         }

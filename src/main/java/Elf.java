@@ -1,6 +1,6 @@
-import parent.Character;
+import lotr.Character;
 
-public class Elf extends parent.Character {
+public class Elf extends Character {
     public Elf() {
         super(10, 10);
     }
@@ -12,5 +12,10 @@ public class Elf extends parent.Character {
         } else {
             target.setPower(target.getPower() - 1);
         }
+    }
+
+    @Override
+    public String toString() {
+        return "Elf{hp=" + getHp() + ", power=" + getPower() +  "}";
     }
 }
